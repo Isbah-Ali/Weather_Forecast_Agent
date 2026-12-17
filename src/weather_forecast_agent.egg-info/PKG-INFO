@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: weather-forecast-agent
+Version: 0.1.0
+Summary: Weather and air-quality forecasting project
+Requires-Python: >=3.10
+Requires-Dist: pandas>=2.0
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: requests>=2.31
+Requires-Dist: tzdata>=2024.1
+Requires-Dist: hopsworks[python]==5.2.5
