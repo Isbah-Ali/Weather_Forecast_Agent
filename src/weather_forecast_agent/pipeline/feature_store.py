@@ -86,7 +86,7 @@ def write_feature_groups(
             feature_group.insert(
                 _prepare_feature_frame(frame),
                 operation="upsert",
-                write_options={"wait_for_job": True},
+                write_options={"wait_for_job": False},
             )
     finally:
         hopsworks.logout()
