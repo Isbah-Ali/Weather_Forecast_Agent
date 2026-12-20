@@ -58,5 +58,5 @@ def test_write_feature_groups_upserts_normalized_rows() -> None:
     assert feature_row["aqi_was_imputed"].dtype == bool
     for call in feature_group.insert.call_args_list:
         assert call.kwargs["operation"] == "upsert"
-        assert call.kwargs["write_options"] == {"wait_for_job": True}
+        assert call.kwargs["write_options"] == {"wait_for_job": False}
     hopsworks.logout.assert_called_once_with()

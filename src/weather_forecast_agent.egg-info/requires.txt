@@ -3,3 +3,7 @@ python-dotenv>=1.0
 requests>=2.31
 tzdata>=2024.1
 hopsworks[python]==5.2.5
+joblib>=1.4
+scikit-learn>=1.6
+statsmodels>=0.14
+torch>=2.6
